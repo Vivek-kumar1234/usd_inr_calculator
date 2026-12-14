@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>USD to INR Calculator</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #eaf2f8;
+            padding: 50px;
+        }
+
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            max-width: 350px;
+            margin: auto;
+        }
+
+        input, button {
+            padding: 12px;
+            margin: 10px;
+            width: 85%;
+        }
+
+        button {
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>USD to INR Calculator</h2>
+
+    <input type="number" id="usd" placeholder="Enter USD">
+
+    <button onclick="convert()">Convert</button>
+
+    <h3 id="result">Indian Rupees: ₹0</h3>
+</div>
+
+<script>
+function convert() {
+    let usd = document.getElementById("usd").value;
+
+    let rate = 92.25;
+
+    let inr = usd * rate;
+
+    document.getElementById("result").innerHTML =
+        "Indian Rupees: ₹" + inr.toFixed(2);
+}
+</script>
+
+</body>
+</html>
